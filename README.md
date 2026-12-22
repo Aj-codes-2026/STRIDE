@@ -2,7 +2,7 @@
 
 A premium footwear demo store built with React and Vite. It includes a product catalogue with filters, a working cart with quantity limits and a discount code, a checkout flow, and a responsive layout for phones, tablets, and desktops.
 
-**Live demo:** YOUR-LIVE-URL
+**Live demo:** https://stride-five-snowy.vercel.app
 
 ## Demo limitations
 
