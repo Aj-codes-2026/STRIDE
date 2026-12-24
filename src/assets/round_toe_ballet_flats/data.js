@@ -4,8 +4,8 @@ import redShoe from "./round-toe-ballet-flats-red.jpg";
 import blueShoe from "./round-toe-ballet-flats-blue.jpg";
 
 export const roundToeBalletFlats = {
-    burgundyShoe,
-    creamShoe,
-    redShoe,
-    blueShoe,
-}
+  burgundyShoe,
+  creamShoe,
+  redShoe,
+  blueShoe,
+};

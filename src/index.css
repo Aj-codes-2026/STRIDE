@@ -20,7 +20,7 @@
   --gradient: linear-gradient(#ebf9ff, #ccefff);
   --newsletter-bg:
     linear-gradient(rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.2)),
-    url("./assets/pattern-light.png");
+    url("./assets/pattern-light.webp");
   --border-color-one: #888;
   --border-color-two: #c9cfd0;
   --transition-all: all 0.3s ease;
@@ -42,7 +42,7 @@
   --gradient: linear-gradient(#000c1a, #001f3f);
   --newsletter-bg:
     linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)),
-    url("./assets/pattern-dark.png");
+    url("./assets/pattern-dark.webp");
   --btn-hover-clr: #23bcfd;
   --btn-text-hover-clr: var(--bg-color);
   --shadow-one: 0 0 4px rgba(255, 255, 255, 0.37);
@@ -814,10 +814,6 @@ header > .nav-bar {
   font-size: 14px;
   font-weight: 600;
   text-decoration: underline;
-}
-
-.refund:hover {
-  opacity: 1;
 }
 
 .checkout {
@@ -1796,6 +1792,10 @@ header > .nav-bar {
   padding-bottom: 15px;
   background-image: var(--newsletter-bg);
   border-radius: 36px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -4019,6 +4019,15 @@ footer .logo {
 
   .cart-product-image-button:hover {
     background: transparent;
+  }
+
+  .refund:hover {
+    opacity: 1;
+  }
+
+  .feature-img-cnt:hover img {
+    transform: rotate(-8deg);
+    scale: 1.1;
   }
 }
 

@@ -4,8 +4,8 @@ import redShoe from "./double-strap-platform-mary-jane-pumps-red.jpg";
 import lavenderShoe from "./double-strap-platform-mary-jane-pumps-lavender.jpg";
 
 export const doubleStrapPlatformMaryJanePumps = {
-    blueShoe,
-    plumShoe,
-    redShoe,
-    lavenderShoe
-}
+  blueShoe,
+  plumShoe,
+  redShoe,
+  lavenderShoe,
+};

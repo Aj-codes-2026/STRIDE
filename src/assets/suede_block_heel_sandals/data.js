@@ -7,11 +7,11 @@ import blueShoe from "./suede-block-heel-sandals-blue.jpg";
 import lavenderShoe from "./suede-block-heel-sandals-lavender.jpg";
 
 export const suedeBlockHeelSandals = {
-    blackShoe,
-    burgundyShoe,
-    creamShoe,
-    yellowShoe,
-    tanShoe,
-    blueShoe,
-    lavenderShoe
-}
+  blackShoe,
+  burgundyShoe,
+  creamShoe,
+  yellowShoe,
+  tanShoe,
+  blueShoe,
+  lavenderShoe,
+};

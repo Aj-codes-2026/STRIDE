@@ -4,8 +4,8 @@ import cartonShoe from "./matte-pointed-toe-stiletto-pumps-carton.jpg";
 import tanShoe from "./matte-pointed-toe-stiletto-pumps-tan.jpg";
 
 export const mattePointedToeStilettoPumps = {
-    blackShoe,
-    brownShoe,
-    cartonShoe,
-    tanShoe
-}
+  blackShoe,
+  brownShoe,
+  cartonShoe,
+  tanShoe,
+};
