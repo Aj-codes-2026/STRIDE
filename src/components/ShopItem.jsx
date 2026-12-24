@@ -27,7 +27,7 @@ const ShopItem = ({
       )}
       <button
         type="button"
-        className={`item-img-cnt ${loaded ? "" : "is-loading"}`}
+        className={`item-img-cnt skeleton-image ${loaded ? "" : "is-loading"}`}
         onClick={onClick}
         aria-label={`View options for ${title}`}
         style={{

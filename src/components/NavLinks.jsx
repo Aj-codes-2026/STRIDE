@@ -22,7 +22,9 @@ const NavLinks = ({
         <Icon size={26} aria-hidden="true" />
         {badge > 0 && <span className="cart-badge">{badge}</span>}
       </button>
-      <span className="nav-link">{formattedText(link)}</span>
+      <span className="nav-link" onClick={onClick}>
+        {formattedText(link)}
+      </span>
     </li>
   );
 };

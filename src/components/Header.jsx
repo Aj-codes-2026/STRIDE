@@ -104,11 +104,14 @@ const Header = () => {
                   ariaControls={
                     icon.iconName === "cart" ? "shopping-cart" : undefined
                   }
-                  onClick={() =>
-                    icon.iconName === "cart"
-                      ? setIsCartOpen(!isCartOpen)
-                      : scrollTo(icon.iconName)
-                  }
+                  onClick={() => {
+                    if (icon.iconName === "cart") {
+                      setIsCartOpen(!isCartOpen);
+                    } else {
+                      setIsCartOpen(false);
+                      scrollTo(icon.iconName);
+                    }
+                  }}
                 />
               ))}
             </ul>

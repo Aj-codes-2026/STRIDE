@@ -26,6 +26,16 @@ const item = {
 
 const FadeImage = ({ images, className, intervalTime = 10000 }) => {
   const [current, setCurrent] = useState(0);
+  const [loadedImages, setLoadedImages] = useState(() => new Set());
+
+  const markImageLoaded = (index) => {
+    setLoadedImages((loaded) => {
+      if (loaded.has(index)) return loaded;
+      const next = new Set(loaded);
+      next.add(index);
+      return next;
+    });
+  };
 
   useEffect(() => {
     images.forEach((src) => {
@@ -41,13 +51,18 @@ const FadeImage = ({ images, className, intervalTime = 10000 }) => {
   }, [images, intervalTime]);
 
   return (
-    <div className={className} aria-hidden="true">
+    <div
+      className={`${className} skeleton-image${loadedImages.has(current) ? "" : " is-loading"}`}
+      aria-hidden="true"
+    >
       {images.map((image, index) => (
         <img
           key={index}
           src={image}
           alt=""
           className={`gallery-fade-img ${index === current ? "active" : ""}`}
+          onLoad={() => markImageLoaded(index)}
+          onError={() => markImageLoaded(index)}
         />
       ))}
     </div>

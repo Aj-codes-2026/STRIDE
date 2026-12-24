@@ -7,6 +7,29 @@ import { useSelected } from "../context/contexts";
 import useFocusTrap from "../hooks/useFocusTrap";
 import { getProductQuantityLimit } from "../config";
 
+const ModalImage = ({ src, alt, className }) => {
+  const [loaded, setLoaded] = useState(false);
+  const imgRef = useRef(null);
+
+  useEffect(() => {
+    if (imgRef.current?.complete) setLoaded(true);
+  }, []);
+
+  return (
+    <span
+      className={`${className} skeleton-image${loaded ? "" : " is-loading"}`}
+    >
+      <img
+        ref={imgRef}
+        src={src}
+        alt={alt}
+        onLoad={() => setLoaded(true)}
+        onError={() => setLoaded(true)}
+      />
+    </span>
+  );
+};
+
 const Modal = () => {
   const [count, setCount] = useState(1);
   const modalRef = useRef(null);
@@ -89,7 +112,9 @@ const Modal = () => {
       >
         <div className="modal-body">
           <div className="product-display">
-            <img
+            <ModalImage
+              key={`${product.id}-${selectedColor}`}
+              className="product-display-image"
               src={
                 product.availableColors.find(
                   (c) => c.colorName === selectedColor,
@@ -130,7 +155,12 @@ const Modal = () => {
                     className={`color-box ${selectedColor === color.colorName ? "selected-color" : ""}`}
                     onClick={() => handleColorChange(color.colorName)}
                   >
-                    <img src={color.colorImg} alt={color.colorName} />
+                    <ModalImage
+                      key={color.colorImg}
+                      className="color-image-cnt"
+                      src={color.colorImg}
+                      alt={color.colorName}
+                    />
                     <span>{color.colorName}</span>
                   </span>
                 ))}
