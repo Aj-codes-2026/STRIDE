@@ -1,19 +1,18 @@
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect, lazy, Suspense, useRef } from "react";
 import {
   MdHome,
   MdShoppingBag,
   MdShoppingCart,
   MdPhotoLibrary,
 } from "react-icons/md";
-const Cart = lazy(() => import("./Cart"));
 import { motion } from "motion/react";
 import NavLinks from "./NavLinks";
 import { useTheme } from "../context/contexts";
 import { useCart } from "../context/contexts";
 import { useScroll } from "../context/contexts";
 import { allIcons } from "../assets/assets";
-import { lazy, Suspense } from "react";
 
+const Cart = lazy(() => import("./Cart"));
 
 const drawerLinks = [
   { label: "Home", href: "#home" },
@@ -24,6 +23,7 @@ const drawerLinks = [
 
 const Header = () => {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [cartLoaded, setCartLoaded] = useState(false);
   const menuRef = useRef(null);
   const hamburgerRef = useRef(null);
   const openerRef = useRef(null);
@@ -67,6 +67,10 @@ const Header = () => {
       openerRef.current = null;
     }
   }, [menuOpen]);
+
+  useEffect(() => {
+    if (isCartOpen) setCartLoaded(true);
+  }, [isCartOpen]);
 
   return (
     <>
@@ -152,9 +156,11 @@ const Header = () => {
           </label>
         </div>
 
-        <Suspense fallback={null}>
-          <Cart />
-        </Suspense>
+        {cartLoaded && (
+          <Suspense fallback={null}>
+            <Cart />
+          </Suspense>
+        )}
       </motion.header>
 
       <nav

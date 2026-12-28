@@ -1,4 +1,4 @@
-import sageShoe from "./sam-edelman-tubular-sandals-sage.jpg";
+import sageShoe from "./sam-edelman-tubular-sandals-sage.avif";
 import whiteShoe from "./sam-edelman-tubular-sandals-white.jpg";
 import blackShoe from "./sam-edelman-tubular-sandals-black.jpg";
 

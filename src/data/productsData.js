@@ -1,5 +1,5 @@
 import { nikeAirJordan1LowShoes } from "../assets/nike_air_jordan_1_low/data";
-import lv_monogram_platform_loafers from "../assets/lv-monogram-platform-loafers.jpg";
+import lv_monogram_platform_loafers from "../assets/lv-monogram-platform-loafers.avif";
 import { nikeDunkLow } from "../assets/nike_dunk_low/data";
 import { highCutTacticalMilitaryBoots } from "../assets/high_cut_tactical_military_boot/data";
 import camouflage_high_cut_tactical_combat_boot from "../assets/camouflage-high-cut-tactical-combat-boot.jpg";
