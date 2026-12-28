@@ -5,10 +5,12 @@ import Gallery from "./components/Gallery";
 import Newsletter from "./components/Newsletter";
 import Footer from "./components/Footer";
 import Products from "./components/Products";
-import Checkout from "./components/Checkout";
 import { useCart } from "./context/contexts";
 import { useCheckout } from "./context/contexts";
 import { AnimatePresence } from "motion/react";
+import { lazy, Suspense } from "react";
+
+const Checkout = lazy(() => import("./components/Checkout"));
 
 const App = () => {
   const { isCheckoutOpen } = useCheckout();
@@ -50,7 +52,13 @@ const App = () => {
         <Newsletter />
       </main>
       <Footer />
-      <AnimatePresence>{isCheckoutOpen && <Checkout />}</AnimatePresence>
+      <AnimatePresence>
+        {isCheckoutOpen && (
+          <Suspense fallback={null}>
+            <Checkout />
+          </Suspense>
+        )}
+      </AnimatePresence>
     </>
   );
 };

@@ -63,6 +63,7 @@ const FadeImage = ({ images, className, intervalTime = 10000 }) => {
           className={`gallery-fade-img ${index === current ? "active" : ""}`}
           onLoad={() => markImageLoaded(index)}
           onError={() => markImageLoaded(index)}
+          loading="lazy"
         />
       ))}
     </div>

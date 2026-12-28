@@ -3,11 +3,13 @@
 @font-face {
   font-family: "Lust";
   src: url("../Fonts/Lust.otf");
+  font-display: swap;
 }
 
 @font-face {
   font-family: "Momo-Signature";
   src: url("../Fonts/MomoSignature-Regular.ttf");
+  font-display: swap;
 }
 
 :root {

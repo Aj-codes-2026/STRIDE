@@ -5,13 +5,15 @@ import {
   MdShoppingCart,
   MdPhotoLibrary,
 } from "react-icons/md";
+const Cart = lazy(() => import("./Cart"));
 import { motion } from "motion/react";
 import NavLinks from "./NavLinks";
-import Cart from "./Cart";
 import { useTheme } from "../context/contexts";
 import { useCart } from "../context/contexts";
 import { useScroll } from "../context/contexts";
 import { allIcons } from "../assets/assets";
+import { lazy, Suspense } from "react";
+
 
 const drawerLinks = [
   { label: "Home", href: "#home" },
@@ -150,7 +152,9 @@ const Header = () => {
           </label>
         </div>
 
-        <Cart />
+        <Suspense fallback={null}>
+          <Cart />
+        </Suspense>
       </motion.header>
 
       <nav

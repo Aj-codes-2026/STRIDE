@@ -40,6 +40,7 @@ const ShopItem = ({
           alt={title}
           onLoad={() => setLoaded(true)}
           onError={() => setLoaded(true)}
+          loading="lazy"
         />
       </button>
       <div className="item-info">

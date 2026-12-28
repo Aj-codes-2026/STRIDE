@@ -124,7 +124,7 @@ const Hero = () => {
             {shuffeledFirst.map((item, index) => {
               return (
                 <div className="card" key={index}>
-                  <img src={item.sliderImg} alt="" />
+                  <img src={item.sliderImg} alt="" loading="lazy" />
                 </div>
               );
             })}
@@ -136,7 +136,7 @@ const Hero = () => {
             {shuffeledFirst.map((item, index) => {
               return (
                 <div className="card" key={index}>
-                  <img src={item.sliderImg} alt="" />
+                  <img src={item.sliderImg} alt="" loading="lazy" />
                 </div>
               );
             })}
@@ -155,7 +155,7 @@ const Hero = () => {
             {shuffeledSecond.map((item, index) => {
               return (
                 <div className="card" key={index}>
-                  <img src={item.sliderImg} alt="" />
+                  <img src={item.sliderImg} alt="" loading="lazy" />
                 </div>
               );
             })}
@@ -167,7 +167,7 @@ const Hero = () => {
             {shuffeledSecond.map((item, index) => {
               return (
                 <div className="card" key={index}>
-                  <img src={item.sliderImg} alt="" />
+                  <img src={item.sliderImg} alt="" loading="lazy" />
                 </div>
               );
             })}
